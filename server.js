@@ -35,7 +35,7 @@ app.post('/api/claude', async (req, res) => {
       },
       body: JSON.stringify({
         model: 'claude-haiku-5-5',
-        max_tokens: 40000,
+        max_tokens: 100000,
         messages: req.body.messages,
         system: req.body.system,
       }),
