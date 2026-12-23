@@ -50,7 +50,7 @@ app.post('/api/claude', async (req, res) => {
           model: 'claude-sonnet-5-6',
 
           // Maximum generated tokens per request
-          max_tokens: 51000,
+          max_tokens: 60000,
 
           messages: req.body.messages,
           system: req.body.system,
